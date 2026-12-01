@@ -1,0 +1,468 @@
+:root {
+            color-scheme: light;
+            --cream: #fffaf9;
+            --pink: #f5dfe3;
+            --rose: #bc7183;
+            --gold: #b89353;
+            --ink: #38252a;
+            --muted: #76666a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--cream);
+            color: var(--ink);
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .site-header {
+            background: var(--rose);
+            padding: 10px 28px;
+        }
+
+        .header-content {
+            align-items: center;
+            display: flex;
+            justify-content: space-between;
+            margin: 0 auto;
+            max-width: 1104px;
+        }
+
+        .wordmark {
+            border-radius: 50%;
+            display: block;
+            height: 64px;
+            overflow: hidden;
+            width: 64px;
+        }
+
+        .wordmark img {
+            display: block;
+            height: 100%;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .nav-links {
+            align-items: center;
+            display: flex;
+            gap: 30px;
+            font-size: 0.9rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            color: var(--cream);
+        }
+
+        .instagram-cta {
+            align-items: center;
+            color: var(--ink);
+            display: inline-flex;
+            gap: 10px;
+            margin-top: 22px;
+            transition: color 160ms ease;
+        }
+
+        .instagram-cta:hover,
+        .instagram-cta:focus-visible {
+            color: var(--rose);
+        }
+
+        .instagram-cta svg {
+            fill: none;
+            height: 26px;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            width: 26px;
+        }
+
+        .instagram-cta .instagram-dot {
+            fill: currentColor;
+            stroke: none;
+        }
+
+        .instagram-cta span {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.35;
+        }
+
+        .instagram-cta small {
+            color: var(--muted);
+            font-size: 0.75rem;
+        }
+
+        .instagram-cta strong {
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .hero {
+            align-items: center;
+            display: grid;
+            gap: 64px;
+            grid-template-columns: 1fr 0.9fr;
+            margin: 0 auto;
+            max-width: 1160px;
+            min-height: 590px;
+            padding: 52px 28px 76px;
+        }
+
+        .hero-copy {
+            max-width: 490px;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        h1,
+        h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            line-height: 1.12;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 6vw, 5.2rem);
+            margin: 18px 0;
+        }
+
+        h1 span {
+            color: var(--rose);
+            font-style: italic;
+        }
+
+        .hero-copy p,
+        .intro p {
+            color: var(--muted);
+            max-width: 420px;
+        }
+
+        .button {
+            background: var(--rose);
+            border: 1px solid var(--rose);
+            border-radius: 2px;
+            color: white;
+            display: inline-block;
+            font-size: 0.86rem;
+            letter-spacing: 0.04em;
+            margin-top: 20px;
+            padding: 13px 22px;
+            transition: background 160ms ease, color 160ms ease;
+        }
+
+        .button:hover,
+        .button:focus-visible {
+            background: transparent;
+            color: var(--rose);
+        }
+
+        .hero-image {
+            border-radius: 48% 48% 4px 4px;
+            height: 490px;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+        }
+
+        .intro {
+            background: #f8ecee;
+            padding: 76px 24px;
+            text-align: center;
+        }
+
+        .intro h2,
+        .gallery h2 {
+            font-size: clamp(2.1rem, 4vw, 3rem);
+            margin: 10px 0 16px;
+        }
+
+        .intro p {
+            margin: 0 auto;
+        }
+
+        .gallery {
+            margin: 0 auto;
+            max-width: 1160px;
+            padding: 88px 28px 100px;
+        }
+
+        .gallery-heading {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .gallery-grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .gallery-card {
+            align-items: center;
+            background: white;
+            border: 1px solid #f0e5e3;
+            display: flex;
+            justify-content: center;
+            min-height: 250px;
+            overflow: hidden;
+            padding: 12px;
+        }
+
+        .gallery-card img {
+            display: block;
+            height: 100%;
+            max-height: 340px;
+            object-fit: contain;
+            width: 100%;
+        }
+
+        .gallery-card--wide {
+            grid-column: span 2;
+        }
+
+        .site-footer {
+            border-top: 1px solid #eadcda;
+            color: var(--muted);
+            font-size: 0.9rem;
+            padding: 54px 28px 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            gap: 48px;
+            grid-template-columns: 2fr 1fr 1fr;
+            margin: 0 auto;
+            max-width: 1104px;
+            padding-bottom: 42px;
+        }
+
+        .footer-brand p {
+            margin: 12px 0 0;
+            max-width: 300px;
+        }
+
+        .footer-brand .wordmark {
+            height: 72px;
+            width: 72px;
+        }
+
+        .footer-column {
+            align-items: flex-start;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-column h2 {
+            color: var(--ink);
+            font-family: "Segoe UI", Arial, sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            margin: 0 0 5px;
+        }
+
+        .footer-column a:hover,
+        .footer-column a:focus-visible {
+            color: var(--rose);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #eadcda;
+            display: flex;
+            font-size: 0.8rem;
+            justify-content: space-between;
+            margin: 0 auto;
+            max-width: 1104px;
+            padding-top: 16px;
+        }
+
+        .floating-actions {
+            bottom: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            position: fixed;
+            right: 24px;
+            z-index: 10;
+        }
+
+        .floating-button {
+            align-items: center;
+            border: 0;
+            border-radius: 50%;
+            box-shadow: 0 4px 16px rgb(56 37 42 / 20%);
+            color: white;
+            cursor: pointer;
+            display: flex;
+            height: 54px;
+            justify-content: center;
+            padding: 14px;
+            transition: transform 160ms ease, box-shadow 160ms ease;
+            width: 54px;
+        }
+
+        .floating-button:hover,
+        .floating-button:focus-visible {
+            box-shadow: 0 6px 20px rgb(56 37 42 / 28%);
+            transform: translateY(-2px);
+        }
+
+        .floating-button svg {
+            fill: currentColor;
+            height: 100%;
+            width: 100%;
+        }
+
+        .whatsapp-button {
+            background: #25d366;
+        }
+
+        .share-button {
+            background: var(--rose);
+        }
+
+        .share-status {
+            background: white;
+            border: 1px solid #eadcda;
+            border-radius: 4px;
+            bottom: 100%;
+            box-shadow: 0 4px 16px rgb(56 37 42 / 12%);
+            color: var(--ink);
+            font-size: 0.8rem;
+            margin: 0 0 12px;
+            padding: 9px 12px;
+            position: absolute;
+            right: 0;
+            white-space: nowrap;
+        }
+
+        .share-status:empty {
+            display: none;
+        }
+
+        @media (max-width: 760px) {
+            .site-header {
+                padding: 10px 20px;
+            }
+
+            .nav-links {
+                gap: 16px;
+            }
+
+            .hero {
+                gap: 32px;
+                grid-template-columns: 1fr 0.85fr;
+                min-height: auto;
+                padding: 48px 20px 60px;
+            }
+
+            .hero-image {
+                height: 390px;
+            }
+
+            .gallery {
+                padding: 68px 20px 76px;
+            }
+
+            .footer-content {
+                gap: 32px;
+                grid-template-columns: 1.5fr 1fr;
+            }
+
+            .footer-brand {
+                grid-column: span 2;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .header-content {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                font-size: 0.82rem;
+                gap: 22px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding-top: 32px;
+            }
+
+            .hero-image {
+                height: 420px;
+                max-width: 390px;
+                justify-self: center;
+                order: -1;
+            }
+
+            .hero-copy {
+                text-align: center;
+            }
+
+            .hero-copy p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .instagram-cta {
+                justify-content: center;
+                text-align: left;
+            }
+
+            .gallery-grid {
+                gap: 12px;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .gallery-card {
+                min-height: 190px;
+                padding: 8px;
+            }
+
+            .gallery-card--wide {
+                grid-column: span 2;
+            }
+
+            .site-footer {
+                padding: 42px 20px 18px;
+            }
+
+            .footer-content {
+                gap: 28px 16px;
+            }
+
+            .footer-bottom {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 4px;
+            }
+
+            .floating-actions {
+                bottom: 16px;
+                right: 16px;
+            }
+        }
