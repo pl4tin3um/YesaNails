@@ -220,8 +220,7 @@
 
         .gallery-card {
             align-items: center;
-            background: white;
-            border: 1px solid #f0e5e3;
+            background: transparent;
             display: flex;
             justify-content: center;
             min-height: 250px;
@@ -359,6 +358,34 @@
 
         .share-status:empty {
             display: none;
+        }
+
+        @media (min-width: 1024px) {
+            .hero {
+                min-height: 650px;
+            }
+
+            .hero-image {
+                height: 540px;
+            }
+
+            .gallery {
+                max-width: 1280px;
+            }
+
+            .gallery-grid {
+                gap: 28px;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .gallery-card {
+                min-height: 420px;
+                padding: 0;
+            }
+
+            .gallery-card img {
+                max-height: 420px;
+            }
         }
 
         @media (max-width: 760px) {
